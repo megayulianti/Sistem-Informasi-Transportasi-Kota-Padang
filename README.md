@@ -1,61 +1,149 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🚌 Sistem Informasi Transportasi Umum Trans Padang
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Sistem Informasi Transportasi Umum Trans Padang adalah aplikasi berbasis website yang dirancang untuk **memudahkan masyarakat dalam memperoleh informasi mengenai transportasi umum Trans Padang**.
 
-## About Laravel
+Sistem ini menyediakan informasi mengenai **halte, rute perjalanan bus, serta posisi bus secara real-time** sehingga pengguna dapat mengetahui rute yang tersedia dan merencanakan perjalanan dengan lebih mudah.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🎯 Tujuan Sistem
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Sistem ini dikembangkan untuk:
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+* Memudahkan pengguna mendapatkan informasi transportasi Trans Padang.
+* Menampilkan daftar halte yang tersedia.
+* Menampilkan rute perjalanan bus.
+* Membantu pengguna mengetahui posisi bus secara real-time.
+* Mempermudah pengguna dalam merencanakan perjalanan.
+* Membantu admin memperbarui informasi halte dan rute secara efisien.
 
-## Learning Laravel
+## 👥 Hak Akses Pengguna
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### 🧑 Pengguna
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+Pengguna dapat menggunakan sistem untuk:
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+* 📍 Melihat daftar halte Trans Padang.
+* 🚌 Melihat rute bus yang tersedia.
+* 🗺️ Melihat informasi lokasi/pergerakan bus secara real-time.
+* 🧭 Mengetahui rute perjalanan yang dapat digunakan.
+* 📅 Merencanakan perjalanan berdasarkan informasi transportasi yang tersedia.
 
-## Laravel Sponsors
+### 👨‍💼 Admin
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+Admin memiliki akses khusus untuk mengelola informasi transportasi, seperti:
 
-### Premium Partners
+* Mengelola data halte.
+* Menambahkan data halte baru.
+* Mengubah informasi halte.
+* Menghapus data halte.
+* Mengelola data rute bus.
+* Menambahkan rute baru.
+* Mengubah informasi rute.
+* Menghapus rute.
+* Memastikan informasi transportasi yang ditampilkan tetap akurat dan terkini.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## 🚌 Fitur Utama
 
-## Contributing
+| Fitur                 | Deskripsi                                                  |
+| --------------------- | ---------------------------------------------------------- |
+| 📍 Data Halte         | Menampilkan informasi halte Trans Padang                   |
+| 🚌 Data Rute          | Menampilkan rute bus yang tersedia                         |
+| 🗺️ Google Maps       | Menampilkan informasi lokasi melalui integrasi Google Maps |
+| 📡 Real-Time Tracking | Membantu pengguna mengetahui posisi bus secara real-time   |
+| 👨‍💼 Admin Dashboard | Mengelola data halte dan rute bus                          |
+| 🔐 Authentication     | Membatasi akses fitur pengelolaan kepada admin             |
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 🔄 Alur Sistem
 
-## Code of Conduct
+```text
+                    USER
+                      │
+                      ▼
+             Membuka Website
+                      │
+          ┌───────────┴───────────┐
+          ▼                       ▼
+     Melihat Halte            Melihat Rute
+          │                       │
+          └───────────┬───────────┘
+                      ▼
+              Google Maps API
+                      │
+                      ▼
+           Posisi Bus Real-Time
+                      │
+                      ▼
+            Merencanakan Perjalanan
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
-## Security Vulnerabilities
+                    ADMIN
+                      │
+                      ▼
+               Login Admin
+                      │
+          ┌───────────┴───────────┐
+          ▼                       ▼
+     Kelola Halte             Kelola Rute
+          │                       │
+          └───────────┬───────────┘
+                      ▼
+             Data Transportasi
+                Ter-update
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 🔌 Integrasi REST API
 
-## License
+Sistem ini memanfaatkan **REST API dan Google Maps** untuk mendukung penyajian informasi lokasi dan membantu pengguna mengetahui posisi bus secara real-time.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Integrasi API memungkinkan sistem untuk menghubungkan aplikasi dengan layanan eksternal sehingga informasi lokasi dapat digunakan sebagai bagian dari fitur transportasi.
+
+## 🛠️ Teknologi yang Digunakan
+
+* **PHP**
+* **Laravel**
+* **MySQL**
+* **HTML**
+* **CSS**
+* **JavaScript**
+* **Bootstrap**
+* **REST API**
+* **Google Maps API**
+* **Git & GitHub**
+
+## 📊 Manfaat Sistem
+
+### Untuk Pengguna
+
+Sistem membantu pengguna mendapatkan informasi transportasi dengan lebih cepat, mengetahui halte dan rute yang tersedia, serta membantu merencanakan perjalanan berdasarkan informasi posisi bus.
+
+### Untuk Admin
+
+Admin dapat mengelola dan memperbarui data halte serta rute bus melalui sistem sehingga informasi transportasi yang tersedia dapat tetap **akurat, terstruktur, dan terkini**.
+
+## 💡 Project Highlights
+
+Beberapa aspek yang menjadi fokus dalam project ini:
+
+* **Web-based Transportation Information System**
+* **CRUD Data Halte & Rute**
+* **REST API Integration**
+* **Google Maps Integration**
+* **Real-Time Bus Location**
+* **Role-Based Access**
+* **Database Management**
+* **Responsive Web Interface**
+
+## 🚀 Project Goal
+
+> **Membangun sistem informasi transportasi berbasis website yang menghubungkan informasi halte, rute, dan lokasi bus secara real-time sehingga pengguna dapat merencanakan perjalanan dengan lebih mudah dan pengelola dapat mengelola informasi transportasi secara efisien.**
+
+---
+
+### 👩‍💻 Developer
+
+**Mega Yulianti**
+Web Developer | PHP & Laravel Developer
+
+**Focus:**
+`PHP` • `Laravel` • `MySQL` • `REST API` • `JavaScript` • `Google Maps API`
+
+⭐ Jika project ini menarik, jangan lupa memberikan **Star ⭐** pada repository ini.
